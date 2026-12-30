@@ -1,0 +1,143 @@
+[
+ {
+  "id": "dorp",
+  "naam": "Rondje onder het dorp",
+  "soort": "voet",
+  "kort": "Een korte frisse neus over het pad onder Montalbert, met uitzicht op Longefoy.",
+  "stappen": [
+   "Loop van de lift langs de VVV naar de Route du Chaillet.",
+   "Neem het pad naar beneden, onder het dorp langs.",
+   "Houd bij de splitsing links aan en klim terug naar het dorp."
+  ],
+  "tip": "Sluit af met een wafel bij L'Etoile of thee bij Le Comptoir.",
+  "basis": "Eigen rondje over het eerste stuk van de VVV-paden naar Longefoy.",
+  "gps": "Het pad onder het dorp valt samen met de gps-track van de VVV voor Le Bois. De aansluiting in het dorp is eigen keuze."
+ },
+ {
+  "id": "patrimoine",
+  "naam": "Erfgoedpad naar Longefoy",
+  "soort": "voet",
+  "kort": "Naar het oude Savoyaardse dorp met rode daken, watermolen, broodoven en kerk. Informatieborden langs het pad.",
+  "stappen": [
+   "Daal vanaf Montalbert af over het pad onder het dorp.",
+   "Volg de borden Chemin du Patrimoine langs de molen naar Longefoy.",
+   "Bekijk de broodoven en de kerk Saint-Jacques.",
+   "Klim over hetzelfde pad terug naar Montalbert."
+  ],
+  "tip": "Halverwege eten kan bij L'Autrefoy. De klim komt op de terugweg.",
+  "vvv": "25 min omlaag, 45 min omhoog",
+  "basis": "VVV-winterpad Chemin du Patrimoine.",
+  "gps": "Het pad naar Longefoy valt samen met gps-tracks van de VVV. De aansluiting in Montalbert en het laatste stukje dorp zijn eigen keuze."
+ },
+ {
+  "id": "superga",
+  "naam": "Longefoy en kapel Superga",
+  "soort": "voet",
+  "kort": "Het erfgoedpad met een extra lus langs de kapel op het plateau boven Longefoy, met zicht op de Mont Pourri.",
+  "stappen": [
+   "Volg het erfgoedpad naar Longefoy.",
+   "Loop door het dorp omhoog naar de Montée de la Chapelle.",
+   "Maak de lus langs de kapel Superga, door bos en open veld.",
+   "Keer via Longefoy en het erfgoedpad terug."
+  ],
+  "tip": "De kapel wordt gerestaureerd; binnen kijken kan alleen op afspraak.",
+  "vvv": "30 min voor de lus bij de kapel",
+  "basis": "VVV-winterpaden Chemin du Patrimoine en Chapelle de la Superga.",
+  "gps": "Het pad naar Longefoy en de lus langs de kapel komen uit gps-tracks van de VVV. De weg door Longefoy naar de kapel is eigen keuze."
+ },
+ {
+  "id": "montgesin",
+  "naam": "Chemin de Montgésin",
+  "soort": "voet",
+  "kort": "Door bos en zonnige open plekken naar het gehucht Montgésin en de kapel Notre-Dame des Neiges. Eerst zicht op de Lauzière, terug op de Mont Blanc.",
+  "stappen": [
+   "Loop door de voetgangersstraat naar Le Signal en neem de weg omhoog.",
+   "Steek de weg naar Montalbert 1600 over en volg het pad naar Montgésin.",
+   "Bezoek de kapel, open van 10.00 tot 17.00 uur.",
+   "Daal af over de weg met bochten terug naar het dorp."
+  ],
+  "tip": "Op de weg terug rijden auto's: loop links en draag iets opvallends.",
+  "vvv": "2 uur, 180 m klimmen",
+  "basis": "VVV-winterpad E.",
+  "gps": "De klim en het rondje door Montgésin vallen grotendeels samen met de gps-track van de VVV. De afdaling volgt eerst die track en daarna de gewone weg, eigen keuze."
+ },
+ {
+  "id": "bois",
+  "naam": "Rondje Le Bois",
+  "soort": "sneeuwschoen",
+  "kort": "Bijna vlak uitzichtpad boven Longefoy en dan door berken, lariksen en sparren terug langs het gehucht Le Bois.",
+  "stappen": [
+   "Loop voorbij La Marmottane het dorp uit en houd na ongeveer 500 meter de bordjes C aan, linksaf.",
+   "Volg het bijna vlakke pad onder het dorp langs, met uitzicht op Longefoy.",
+   "Steek de grote weg naar Montalbert over en volg het bospad naar het zuidwesten.",
+   "Keer via het bos terug naar Le Bois en over de Chemin de Le Bois naar het dorp."
+  ],
+  "tip": "Het pad wordt niet geprepareerd. Vraag de VVV of er genoeg sneeuw ligt en of het begaanbaar is.",
+  "vvv": "2 uur tot 2 u 30, 150 m klimmen. De VVV noemt 4 km, maar de eigen gps-track is langer",
+  "basis": "VVV-winterpad C, 21 dec t/m 25 apr.",
+  "gps": "De route volgt de gps-track van de VVV voor dit sneeuwschoenpad, met verschillen tot ongeveer 12 meter. Alleen in het dorp wijkt de lijn af."
+ },
+ {
+  "id": "revers",
+  "naam": "Chemin du Revers",
+  "soort": "voet",
+  "kort": "De mooiste ronde langs gehuchten: Planchamp met de kapel Saint-Grégoire, Longefoy en het erfgoedpad terug.",
+  "stappen": [
+   "Loop voorbij La Marmottane het dorp uit, het pad naar het oosten op.",
+   "Daal door het bos af richting Planchamp en volg de borden A en B.",
+   "Loop over de stille weg naar Longefoy.",
+   "Klim bij de molen linksaf over het erfgoedpad terug naar Montalbert."
+  ],
+  "tip": "Neem de lunch in Longefoy, dan heb je kracht voor de klim terug. De paden kunnen ijzig zijn.",
+  "vvv": "2 u 10 tot 2 u 30, 150 m klimmen",
+  "basis": "VVV-winterpad A/B.",
+  "gps": "Van Planchamp via Longefoy terug naar Montalbert valt de lijn vrijwel samen met een gps-track van de VVV. Het eerste stuk, van Montalbert omlaag naar Planchamp, kon ik niet met een track controleren."
+ },
+ {
+  "id": "forperet",
+  "naam": "Lunchwandeling Le Forperet",
+  "soort": "voet",
+  "kort": "Omhoog via Montgésin naar bergrestaurant Le Forperet op Montalbert 1600, en over de weg terug.",
+  "stappen": [
+   "Volg de Chemin de Montgésin tot de kapel.",
+   "Loop over het pad verder naar Montalbert 1600.",
+   "De laatste 100 meter naar Le Forperet staan niet op de kaart: volg de borden.",
+   "Daal af over de weg via Montgésin."
+  ],
+  "tip": "Reserveer je lunch en vertrek vóór 11 uur, dan ben je ruim voor donker terug.",
+  "basis": "Eigen route over VVV-winterpad E, wandelpad en weg.",
+  "gps": "De klim naar Montgésin valt samen met de gps-track van de VVV. De rest is eigen route over paden en wegen uit OpenStreetMap, zonder controle met een track."
+ },
+ {
+  "id": "biodiv",
+  "naam": "Biodiversiteitspad",
+  "soort": "sneeuwschoen",
+  "kort": "Leuk met kinderen: spelletjes en raadsels over het bos en de dieren.",
+  "stappen": [
+   "Loop naar de parkeerplaats Le Chaillet.",
+   "Ga daar omhoog langs de uiterste rand van de skipiste Pravendue.",
+   "Loop bij het grote informatiebord iets verder omhoog en sla linksaf het bospad in.",
+   "Maak het korte rondje en ga dezelfde weg terug."
+  ],
+  "tip": "Het begin loopt langs een skipiste. Blijf aan de uiterste rand en geef skiërs voorrang.",
+  "vvv": "1 u 30",
+  "basis": "VVV-sneeuwschoenpad vanaf Le Chaillet.",
+  "gps": "Niet gecontroleerd met een wintertrack: de VVV geeft alleen een track van het zomerpad. De lijn volgt het paadje uit OpenStreetMap dat past bij de winterbeschrijving."
+ },
+ {
+  "id": "bovet",
+  "naam": "Bief Bovet, dagtocht",
+  "soort": "sneeuwschoen",
+  "kort": "Voor wie een hele dag wil: lopend naar Montalbert 1600 en dan het stille bospad langs het oude waterkanaal.",
+  "stappen": [
+   "Loop via Montgésin naar de parkeerplaats Dou de la Ramaz op 1600.",
+   "Volg de bordjes Bief Bovet langs het water.",
+   "Keer om waar de lus eindigt, of eerder als het laat wordt.",
+   "Ga over de weg terug naar Montalbert."
+  ],
+  "tip": "Dit is lang en zwaar. Met de bus of auto naar Dou de la Ramaz blijft alleen het mooiste deel over. Het pad kruist skipistes.",
+  "vvv": "Vanaf 1600 heen en terug ongeveer 4 uur",
+  "basis": "VVV-sneeuwschoenpad Bief Bovet, 21 dec t/m 25 apr.",
+  "gps": "Het pad langs de Bief Bovet valt grotendeels samen met een gps-track van de VVV voor de zomer. De weg ernaartoe is eigen keuze en niet met een track gecontroleerd."
+ }
+]

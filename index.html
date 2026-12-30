@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ginekes Wandeling 2027</title>
+<meta name="claude:search" content="Winterwandelapp voor Plagne Montalbert, in het Nederlands. Kies een wandeling vanaf de voet van de lift of zoek een restaurant of winkel en zie de looptijd, hoogtemeters en route op een kaart, zonder liften en zo veel mogelijk buiten de skipistes. Blauwe lucht, witte bergen, oranje routelijn.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icoon-192.png"><link rel="apple-touch-icon" href="icoon-180.png"><meta name="theme-color" content="#1560bd">
+<link rel="stylesheet" href="stijl.css"></head><body>
+<header><svg viewBox="0 0 1200 300" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">
+<path fill="#7fb2ea" d="M0 190Q90 150 150 96L210 140 300 40Q340 74 372 112L430 70 520 150 640 84 720 130 850 30 950 120 1040 80 1200 170V300H0Z"/>
+<path fill="#fff" d="M0 240 130 176 240 206 400 92 470 128 520 112 690 214 800 176 960 84 1200 210V300H0Z"/>
+<path fill="#cfe2f5" d="M400 92 470 128 520 112 690 214 640 236 560 190 500 178 452 142ZM960 84 1200 210V262L1090 214 1040 160 990 136Z"/>
+<path fill="#fff" d="M0 262Q300 214 620 252T1200 236V300H0Z"/>
+<path fill="none" stroke="#9fc0e2" stroke-width="5" stroke-linecap="round" stroke-dasharray="3 13" d="M560 300Q640 282 700 276T860 262T905 256"/>
+<g id="bomen" fill="#1c5c4d"><path d="M1010 268l14-34 14 34ZM1014 250l10-28 10 28ZM1050 262l18-44 18 44ZM1055 240l13-34 13 34ZM1096 268l13-32 13 32ZM1100 250l9-24 9 24ZM470 266l12-30 12 30ZM500 268l16-40 16 40ZM505 246l11-30 11 30Z"/></g>
+<g stroke-linecap="round" stroke-linejoin="round" fill="none"><path stroke="#10243c" stroke-width="6" d="M922 230l-9 13-6 12M922 230l8 13 3 13"/><path stroke="#d9400f" stroke-width="13" d="M922 226l3-17"/><path stroke="#10243c" stroke-width="4" d="M926 211l12 10M941 215l5 42M922 211l-9 10M912 218l-6 38"/></g><circle cx="928" cy="195" r="7" fill="#f3c9a8"/><path fill="#d9400f" d="M920 194a8 8 0 0 1 16-2l1 2Z"/></svg>
+<div class="w"><h1>Ginekes Wandeling 2027</h1><p>Winterwandelen vanaf Plagne Montalbert, onder aan de skilift. Alles te voet, zonder liften.</p></div></header>
+<main class="w">
+<div class="tabs" role="tablist"><button role="tab" id="t-wandel" aria-controls="lijst" aria-selected="true">Wandelingen</button><button role="tab" id="t-zoek" aria-controls="lijst" aria-selected="false">Eten en winkels</button></div>
+<div class="app">
+<div class="links">
+<div id="f-zoek" hidden><label for="q">Zoek een restaurant of winkel</label><input id="q" type="search" placeholder="Bijvoorbeeld pizza, brood of Longefoy" autocomplete="off"><div class="row" id="soort"><button data-s="eten" aria-pressed="true">Restaurants</button><button data-s="winkel" aria-pressed="false">Winkels</button><button data-s="" aria-pressed="false">Alles</button></div></div>
+<div class="opties"><div><label for="duur" id="duur-l">Hoe lang</label><select id="duur"></select></div><div><label for="tempo">Tempo</label><select id="tempo"><option value="0.75">Rustig</option><option value="1" selected>Gewoon</option><option value="1.25">Stevig</option></select></div><div><label for="tijd">Vertrek (of nu)</label><input id="tijd" type="time"></div></div>
+<p class="m" id="aantal" role="status">Kaart en paden laden…</p>
+<ul id="lijst" role="tabpanel"></ul></div>
+<div class="rechts" id="rechts"><div id="kader"><canvas id="kaart" tabindex="0" role="img" aria-label="Wandelkaart van Montalbert. Verschuif met de pijltjestoetsen, zoom met plus en min."></canvas><div class="zoom"><button id="in" aria-label="Inzoomen">+</button><button id="uit" aria-label="Uitzoomen">−</button></div><p id="hint" hidden></p><button id="mij" hidden>Naar mijn plek</button></div>
+<p class="leg"><span class="k1">jouw route</span><span class="k2">skipiste, niet lopen</span><span class="k3">wandelpad</span><span class="k4">weg</span></p>
+<button id="gps" hidden>Loop mee met gps</button><p id="loop" role="status" hidden></p><div class="start"><span>Startpunt: <b id="startnaam">de voet van de lift</b></span><button id="prik">Kies op de kaart</button><button id="reset" hidden>Terug naar de lift</button></div>
+<section id="detail" aria-live="polite"></section><button id="terug">Terug naar de lijst</button></div>
+</div></main>
+<section class="veilig"><div class="w"><h2>Veilig op pad in de winter</h2><div class="kol">
+<div><h3>Voor je vertrekt</h3><p>Paden kunnen na sneeuwval dicht of onvindbaar zijn, en bij weinig sneeuw ijzig. Vraag de VVV wat vandaag open is: <b>+33 4 79 09 77 33</b>, dagelijks 9.00 tot 12.30 en 13.30 tot 18.00 uur.</p><p><a href="https://de.la-plagne.com/sites/default/files/brochures/pdf/PLAN%20PIETONS%20Montalbert%20H25.pdf">Officiële winterpadenkaart (pdf)</a></p><p><a href="https://snzt-terlet.github.io/familie-naardesneeuw/">Sneeuw en weer in Familie Naardesneeuw</a></p></div>
+<div><h3>Onderweg</h3><p>Loop niet over skipistes. Moet je er een oversteken, dan hebben skiërs voorrang. Draag schoenen met grip en neem water, een warme laag en een lampje mee.</p><p id="zon"></p><p>Bij meelopen met gps blijft je locatie op je eigen telefoon. Laat het scherm aan: met het scherm uit stopt de gps. Dat kost batterij, dus neem een powerbank mee.</p></div>
+<div><h3>Bij nood</h3><p class="nood">112</p><p>Pistehulp Montalbert: <b>+33 4 79 09 67 60</b></p></div></div>
+<p class="m">Paden, pistes en gebouwen: © OpenStreetMap-bijdragers, via <a href="https://overturemaps.org/">Overture Maps</a>, december 2026. Hoogtes: Mapzen Terrain Tiles op AWS. Wandelingen en openingstijden: <a href="https://en.la-plagne.com/plagne-montalbert">VVV La Plagne</a> en Auvergne-Rhône-Alpes Tourisme, bekeken op 30 december 2026. De routelijnen volgen paden uit OpenStreetMap en zijn waar mogelijk vergeleken met gps-tracks van de VVV. Per wandeling staat hoe zeker de lijn is. Volg ter plaatse altijd de borden. Dit is geen officiële app van La Plagne.</p></div></section>
+<script src="app.js"></script><script>if("serviceWorker"in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{})</script></body></html>
